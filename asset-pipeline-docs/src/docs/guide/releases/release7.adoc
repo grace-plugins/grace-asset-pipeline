@@ -1,3 +1,19 @@
+=== 7.2.2
+
+link:{github}/releases/tag/v7.2.1[release notes]
+
+🛠 Improvements
+
+* Add release notes for 7.2.2
+* Update README
+* Upgrade Gradle version in sdkmanrc to 8.14.9 link:{github}/issues/152[#152]
+
+🚀 Dependency Upgrades
+
+* Upgrade to Grace 2024.2.1 link:{github}/issues/150[#150]
+* Upgrade to Gradle 8.14.9 link:{github}/issues/149[#149]
+* Upgrade to Groovy 4.0.34 link:{github}/issues/151[#151]
+
 === 7.2.1
 
 link:{github}/releases/tag/v7.2.1[release notes]
@@ -6,14 +22,14 @@ link:{github}/releases/tag/v7.2.1[release notes]
 
 * Add release notes for 7.2.1
 * Update README
-* Improvements for Gradle build scripts #147
-* Include LICENSE and NOTICE files into the JAR file #145
-* Upgrade Gradle version in sdkmanrc to 8.14.8 #143
+* Improvements for Gradle build scripts link:{github}/issues/147[#147]
+* Include LICENSE and NOTICE files into the JAR file link:{github}/issues/145[#145]
+* Upgrade Gradle version in sdkmanrc to 8.14.8 link:{github}/issues/143[#143]
 
 🚀 Dependency Upgrades
 
-* Upgrade to Grace 2024.2.0 #141
-* Upgrade to Gradle 8.14.8 #139
+* Upgrade to Grace 2024.2.0 link:{github}/issues/141[#141]
+* Upgrade to Gradle 8.14.8 link:{github}/issues/139[#139]
 
 ⚙️ Tasks
 
