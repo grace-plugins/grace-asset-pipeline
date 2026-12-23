@@ -5,8 +5,8 @@ plugins {
 
 def DOCUMENTATION_GROUP = 'Documentation'
 
-ext['springBootVersion'] = '4.0.9'
-ext['springFrameworkVersion'] = '7.0.10'
+ext['springBootVersion'] = '4.0.10'
+ext['springFrameworkVersion'] = '7.0.11'
 
 repositories {
     mavenCentral()
